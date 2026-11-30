@@ -1,5 +1,17 @@
 # Changelog
 
+## [2.67.0](https://github.com/rolehippie/cloud/compare/v2.66.0...v2.67.0) (2026-11-30)
+
+* automated readme update [skip ci] ([a1777c2](https://github.com/rolehippie/cloud/commit/a1777c2dab01683c8e6da5df6a502c29d323a860))
+
+### Dependencies
+
+* **minor:** update dependency hetznercloud/cli to v1.71.0 ([#209](https://github.com/rolehippie/cloud/issues/209)) ([416be34](https://github.com/rolehippie/cloud/commit/416be340b88523871917d100a8d9d88ae0377cf4))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#205](https://github.com/rolehippie/cloud/issues/205)) ([6d60cdf](https://github.com/rolehippie/cloud/commit/6d60cdfd4ce4aab419d5dd0d38aba62945999c88))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#206](https://github.com/rolehippie/cloud/issues/206)) ([de1a425](https://github.com/rolehippie/cloud/commit/de1a4256d0729ddeaa68804e7757d8c78f2fb807))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#207](https://github.com/rolehippie/cloud/issues/207)) ([202b9bf](https://github.com/rolehippie/cloud/commit/202b9bf54dad3881bdb852edb52607b4291e5b71))
+* **mise:** update dependency prek to v0.5.12 ([#208](https://github.com/rolehippie/cloud/issues/208)) ([f2508c4](https://github.com/rolehippie/cloud/commit/f2508c40c71edaa869a73710b637d9d32c8f30b7))
+
 ## [2.66.0](https://github.com/rolehippie/cloud/compare/v2.65.1...v2.66.0) (2026-11-23)
 
 * automated readme update [skip ci] ([6b91175](https://github.com/rolehippie/cloud/commit/6b91175a525720fe46996bab6e9a25af3dd168da))
