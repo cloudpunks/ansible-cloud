@@ -84,7 +84,7 @@ Architecture for azure
 #### Default value
 
 ```YAML
-cloud_azure_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+cloud_azure_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv7l': 'armhf'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### cloud_azure_enabled
@@ -114,7 +114,7 @@ Architecture for eksctl
 #### Default value
 
 ```YAML
-cloud_eksctl_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+cloud_eksctl_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### cloud_eksctl_download
@@ -154,7 +154,7 @@ Architecture for hcloud
 #### Default value
 
 ```YAML
-cloud_hcloud_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+cloud_hcloud_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'armv6', 'armv7l': 'armv7'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### cloud_hcloud_download
@@ -204,7 +204,7 @@ Architecture for s5cmd
 #### Default value
 
 ```YAML
-cloud_s5cmd_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else '64bit' }}"
+cloud_s5cmd_arch: "{{ {'x86_64': '64bit', 'i386': '32bit', 'i686': '32bit', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv6l': 'armv6', 'ppc64le': 'ppc64le'}.get(ansible_facts['architecture'], '64bit') }}"
 ```
 
 ### cloud_s5cmd_download
