@@ -1,5 +1,25 @@
 # Changelog
 
+## [2.68.0](https://github.com/rolehippie/cloud/compare/v2.67.0...v2.68.0) (2026-12-07)
+
+* automated readme update [skip ci] ([3001faf](https://github.com/rolehippie/cloud/commit/3001faf8f31b7d48dc23694eea84f5d2f0322dab))
+* automated readme update [skip ci] ([7badb3a](https://github.com/rolehippie/cloud/commit/7badb3ad4a3fe5e903a91ed232e4ff2b301d8354))
+* automated readme update [skip ci] ([56780ce](https://github.com/rolehippie/cloud/commit/56780cef2111f10bc8b89d9475f69ab357b34170))
+
+### Features
+
+* extend arch detection list to all available values ([9e4ed26](https://github.com/rolehippie/cloud/commit/9e4ed26c0c793c3a5e6b49203fa18c392cba9348))
+
+### Dependencies
+
+* **minor:** update dependency eksctl-io/eksctl to v0.233.0 ([#215](https://github.com/rolehippie/cloud/issues/215)) ([2592729](https://github.com/rolehippie/cloud/commit/25927294c4d990d52470316402219161705989ec))
+* **minor:** update dependency hetznercloud/cli to v1.72.0 ([#212](https://github.com/rolehippie/cloud/issues/212)) ([e3800f1](https://github.com/rolehippie/cloud/commit/e3800f13191f3dabb6f68af8c59c09636f092596))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#210](https://github.com/rolehippie/cloud/issues/210)) ([c4c12ba](https://github.com/rolehippie/cloud/commit/c4c12ba18952e567d04cd3306c1be705a18494fb))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#213](https://github.com/rolehippie/cloud/issues/213)) ([4519d61](https://github.com/rolehippie/cloud/commit/4519d61fec196834a406c58f4560c39fec00c78f))
+* **mise:** update dependency prek to v0.6.0 ([#211](https://github.com/rolehippie/cloud/issues/211)) ([8518b2c](https://github.com/rolehippie/cloud/commit/8518b2cd797b2bcf3c23295a9c72d621f5e9c4ac))
+* **mise:** update dependency prek to v0.6.1 ([#216](https://github.com/rolehippie/cloud/issues/216)) ([569dd2a](https://github.com/rolehippie/cloud/commit/569dd2af4b66983745952b1b4be5d07c91c682a6))
+* **patch:** update dependency hetznercloud/cli to v1.72.1 ([#214](https://github.com/rolehippie/cloud/issues/214)) ([00b53ff](https://github.com/rolehippie/cloud/commit/00b53ff79f32de46872bda1c7fdc05e35815bbcd))
+
 ## [2.67.0](https://github.com/rolehippie/cloud/compare/v2.66.0...v2.67.0) (2026-11-30)
 
 * automated readme update [skip ci] ([a1777c2](https://github.com/rolehippie/cloud/commit/a1777c2dab01683c8e6da5df6a502c29d323a860))
