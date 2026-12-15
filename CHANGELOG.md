@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.69.0](https://github.com/rolehippie/cloud/compare/v2.68.0...v2.69.0) (2026-12-15)
+
+* automated readme update [skip ci] ([5b2da87](https://github.com/rolehippie/cloud/commit/5b2da87f41fe1fb9082c4cd9d0188fe7e6b95df7))
+
+### Dependencies
+
+* **minor:** update dependency eksctl-io/eksctl to v0.234.0 ([#217](https://github.com/rolehippie/cloud/issues/217)) ([2fdb33e](https://github.com/rolehippie/cloud/commit/2fdb33e7244927ab8774145d654de360c1cfb982))
+
 ## [2.68.0](https://github.com/rolehippie/cloud/compare/v2.67.0...v2.68.0) (2026-12-07)
 
 * automated readme update [skip ci] ([3001faf](https://github.com/rolehippie/cloud/commit/3001faf8f31b7d48dc23694eea84f5d2f0322dab))
